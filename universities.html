@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>合作院校 - 全球200+优质院校资源 - 望宸教育</title>
+    <meta name="description" content="南京望宸教育与全球200余所优质院校建立合作，包括英国G5、美国常春藤、澳洲八大等世界名校。">
+    <meta name="keywords" content="英国留学,美国留学,澳洲留学,加拿大留学,新加坡留学,香港留学,合作院校,世界名校">
+    <!-- Open Graph -->
+    <meta property="og:title" content="合作院校 - 全球200+优质院校资源 - 望宸教育">
+    <meta property="og:description" content="与全球200余所优质院校建立合作，覆盖英美澳加新港等热门留学目的地。">
+    <meta property="og:url" content="https://chrisjame.github.io/wangchen-edu/universities.html">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon"></span>
+                    <span class="logo-text">望宸教育</span>
+                </a>
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="services.html">服务项目</a></li>
+                    <li><a href="universities.html" class="active">合作院校</a></li>
+                    <li><a href="cases.html">成功案例</a></li>
+                    <li><a href="about.html">关于我们</a></li>
+                    <li><a href="about.html#contact" class="nav-cta">联系我们</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="index.html" onclick="toggleMobileMenu()">首页</a></li>
+            <li><a href="services.html" onclick="toggleMobileMenu()">服务项目</a></li>
+            <li><a href="universities.html" onclick="toggleMobileMenu()">合作院校</a></li>
+            <li><a href="cases.html" onclick="toggleMobileMenu()">成功案例</a></li>
+            <li><a href="about.html" onclick="toggleMobileMenu()">关于我们</a></li>
+            <li><a href="about.html#contact" onclick="toggleMobileMenu()">联系我们</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- Page Header -->
+        <section style="padding: 120px 0 40px; background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);">
+            <div class="container">
+                <div class="breadcrumb" style="color: rgba(255,255,255,0.8);">
+                    <a href="index.html" style="color: rgba(255,255,255,0.8);">首页</a>
+                    <span style="margin: 0 8px;">›</span>
+                    <span style="color: #fff;">合作院校</span>
+                </div>
+                <h1 style="color: #fff; margin-top: 16px;">合作院校</h1>
+                <p style="color: rgba(255,255,255,0.9); font-size: 1.125rem; margin-top: 12px;">全球优质院校资源，助力您的名校之路</p>
+            </div>
+        </section>
+
+        <!-- Universities Section -->
+        <section class="universities">
+            <div class="container">
+                <div class="univ-tabs">
+                    <button class="univ-tab active" onclick="switchUnivTab('uk')">英国</button>
+                    <button class="univ-tab" onclick="switchUnivTab('usa')">美国</button>
+                    <button class="univ-tab" onclick="switchUnivTab('au')">澳大利亚</button>
+                    <button class="univ-tab" onclick="switchUnivTab('ca')">加拿大</button>
+                    <button class="univ-tab" onclick="switchUnivTab('asia')">亚洲</button>
+                </div>
+                <div class="univ-content active" id="univ-uk">
+                    <div class="univ-grid">
+                        <div class="univ-card">帝国理工学院</div>
+                        <div class="univ-card">伦敦大学学院</div>
+                        <div class="univ-card">爱丁堡大学</div>
+                        <div class="univ-card">曼彻斯特大学</div>
+                        <div class="univ-card">伦敦国王学院</div>
+                        <div class="univ-card">布里斯托大学</div>
+                        <div class="univ-card">格拉斯哥大学</div>
+                        <div class="univ-card">谢菲尔德大学</div>
+                        <div class="univ-card">华威大学</div>
+                        <div class="univ-card">南安普顿大学</div>
+                        <div class="univ-card">利兹大学</div>
+                        <div class="univ-card">伯明翰大学</div>
+                    </div>
+                </div>
+                <div class="univ-content" id="univ-usa">
+                    <div class="univ-grid">
+                        <div class="univ-card">哥伦比亚大学</div>
+                        <div class="univ-card">纽约大学</div>
+                        <div class="univ-card">南加州大学</div>
+                        <div class="univ-card">波士顿大学</div>
+                        <div class="univ-card">东北大学</div>
+                        <div class="univ-card">加州大学戴维斯分校</div>
+                        <div class="univ-card">威斯康星大学麦迪逊分校</div>
+                        <div class="univ-card">伊利诺伊大学香槟分校</div>
+                        <div class="univ-card">普渡大学</div>
+                        <div class="univ-card">罗格斯大学</div>
+                        <div class="univ-card">雪城大学</div>
+                        <div class="univ-card">宾州州立大学</div>
+                    </div>
+                </div>
+                <div class="univ-content" id="univ-au">
+                    <div class="univ-grid">
+                        <div class="univ-card">澳大利亚国立大学</div>
+                        <div class="univ-card">墨尔本大学</div>
+                        <div class="univ-card">悉尼大学</div>
+                        <div class="univ-card">新南威尔士大学</div>
+                        <div class="univ-card">昆士兰大学</div>
+                        <div class="univ-card">莫纳什大学</div>
+                        <div class="univ-card">西澳大学</div>
+                        <div class="univ-card">阿德莱德大学</div>
+                        <div class="univ-card">悉尼科技大学</div>
+                        <div class="univ-card">昆士兰科技大学</div>
+                        <div class="univ-card">麦考瑞大学</div>
+                        <div class="univ-card">皇家墨尔本理工大学</div>
+                    </div>
+                </div>
+                <div class="univ-content" id="univ-ca">
+                    <div class="univ-grid">
+                        <div class="univ-card">多伦多大学</div>
+                        <div class="univ-card">麦吉尔大学</div>
+                        <div class="univ-card">英属哥伦比亚大学</div>
+                        <div class="univ-card">滑铁卢大学</div>
+                        <div class="univ-card">阿尔伯塔大学</div>
+                        <div class="univ-card">麦克马斯特大学</div>
+                        <div class="univ-card">西安大略大学</div>
+                        <div class="univ-card">卡尔加里大学</div>
+                        <div class="univ-card">女王大学</div>
+                        <div class="univ-card">戴尔豪斯大学</div>
+                        <div class="univ-card">渥太华大学</div>
+                        <div class="univ-card">西蒙菲莎大学</div>
+                    </div>
+                </div>
+                <div class="univ-content" id="univ-asia">
+                    <div class="univ-grid">
+                        <div class="univ-card">新加坡国立大学</div>
+                        <div class="univ-card">南洋理工大学</div>
+                        <div class="univ-card">香港大学</div>
+                        <div class="univ-card">香港中文大学</div>
+                        <div class="univ-card">香港科技大学</div>
+                        <div class="univ-card">香港城市大学</div>
+                        <div class="univ-card">香港理工大学</div>
+                        <div class="univ-card">东京大学</div>
+                        <div class="univ-card">京都大学</div>
+                        <div class="univ-card">早稻田大学</div>
+                        <div class="univ-card">庆应义塾大学</div>
+                        <div class="univ-card">东京工业大学</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Banner -->
+        <section class="cta-banner">
+            <div class="container">
+                <h3>想了解更多院校信息？</h3>
+                <a href="about.html#contact" class="btn btn-primary">免费咨询</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-icon"></span>
+                        <span class="logo-text">望宸教育</span>
+                    </div>
+                    <p>南京望宸教育科技专注国际教育12年，为您提供专业、高效、可靠的留学申请服务。</p>
+                    <div class="footer-social">
+                        <a href="javascript:void(0)" class="social-link" title="即将开放">WeChat</a>
+                        <a href="javascript:void(0)" class="social-link" title="即将开放">Weibo</a>
+                        <a href="javascript:void(0)" class="social-link" title="即将开放">Douyin</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="services.html">服务项目</a></li>
+                        <li><a href="universities.html">合作院校</a></li>
+                        <li><a href="cases.html">成功案例</a></li>
+                        <li><a href="about.html">关于我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>留学服务</h4>
+                    <ul>
+                        <li><a href="services.html#cooperative">中外合作办学</a></li>
+                        <li><a href="services.html#overseas">本科留学</a></li>
+                        <li><a href="services.html#overseas">硕士留学</a></li>
+                        <li><a href="services.html#overseas">博士申请</a></li>
+                        <li><a href="services.html#planning">签证指导</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>留学国家</h4>
+                    <ul>
+                        <li><a href="universities.html">英国留学</a></li>
+                        <li><a href="universities.html">美国留学</a></li>
+                        <li><a href="universities.html">澳洲留学</a></li>
+                        <li><a href="universities.html">加拿大留学</a></li>
+                        <li><a href="universities.html">亚洲留学</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="footer-year"></span> 南京望宸教育科技有限公司 版权所有 | 苏ICP备XXXXXXXX号-1</p>
+                <p>地址：南京市鼓楼区中山北路88号建伟大厦18层 | 电话：<a href="tel:4008888888" style="color: inherit;">400-888-8888</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" title="返回顶部">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
